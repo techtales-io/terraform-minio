@@ -1,0 +1,18 @@
+---
+apiVersion: terraform.techtales.io/v1alpha1
+kind: MinioUser
+metadata:
+  name: cnpg-utility-arcane
+  namespace: nas.techtales.io
+spec:
+  description: cnpg backup user for arcane database (utility cluster)
+  disabled: false
+  permissions:
+    - bucket: cnpg
+      path: /*
+      actions:
+        - ListBucket
+    - bucket: cnpg
+      path: /utility/arcane/*
+      actions:
+        - "*"
