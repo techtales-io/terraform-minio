@@ -10,9 +10,9 @@
 
 | Name | Version |
 | ---- | ------- |
-| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.9.0, <= 1.17.1 |
-| <a name="requirement_minio"></a> [minio](#requirement\_minio) | 3.45.1 |
-| <a name="requirement_vault"></a> [vault](#requirement\_vault) | 5.13.0 |
+| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.9.0, <= 1.17.3 |
+| <a name="requirement_minio"></a> [minio](#requirement\_minio) | 3.49.1 |
+| <a name="requirement_vault"></a> [vault](#requirement\_vault) | 5.14.0 |
 
 ## Providers
 
@@ -34,7 +34,7 @@
 
 | Name | Type |
 | ---- | ---- |
-| [vault_generic_secret.terraform_minio](https://registry.terraform.io/providers/hashicorp/vault/5.13.0/docs/data-sources/generic_secret) | data source |
+| [vault_generic_secret.terraform_minio](https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/generic_secret) | data source |
 
 ## Inputs
 

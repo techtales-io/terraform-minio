@@ -39,6 +39,6 @@ resource "minio_iam_policy" "main" {
 }
 
 resource "minio_iam_user_policy_attachment" "main" {
-  user_name   = var.config.spec.user
+  user_name   = var.user
   policy_name = minio_iam_policy.main.name
 }
