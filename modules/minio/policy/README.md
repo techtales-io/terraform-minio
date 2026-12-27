@@ -10,14 +10,14 @@
 
 | Name | Version |
 | ---- | ------- |
-| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.9.0, <= 1.17.1 |
-| <a name="requirement_minio"></a> [minio](#requirement\_minio) | 3.45.1 |
+| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.9.0, <= 1.17.3 |
+| <a name="requirement_minio"></a> [minio](#requirement\_minio) | 3.49.1 |
 
 ## Providers
 
 | Name | Version |
 | ---- | ------- |
-| <a name="provider_minio"></a> [minio](#provider\_minio) | 3.45.1 |
+| <a name="provider_minio"></a> [minio](#provider\_minio) | 3.49.1 |
 
 ## Modules
 
@@ -27,15 +27,16 @@ No modules.
 
 | Name | Type |
 | ---- | ---- |
-| [minio_iam_policy.main](https://registry.terraform.io/providers/aminueza/minio/3.45.1/docs/resources/iam_policy) | resource |
-| [minio_iam_user_policy_attachment.main](https://registry.terraform.io/providers/aminueza/minio/3.45.1/docs/resources/iam_user_policy_attachment) | resource |
-| [minio_iam_policy_document.main](https://registry.terraform.io/providers/aminueza/minio/3.45.1/docs/data-sources/iam_policy_document) | data source |
+| [minio_iam_policy.main](https://registry.terraform.io/providers/aminueza/minio/3.49.1/docs/resources/iam_policy) | resource |
+| [minio_iam_user_policy_attachment.main](https://registry.terraform.io/providers/aminueza/minio/3.49.1/docs/resources/iam_user_policy_attachment) | resource |
+| [minio_iam_policy_document.main](https://registry.terraform.io/providers/aminueza/minio/3.49.1/docs/data-sources/iam_policy_document) | data source |
 
 ## Inputs
 
 | Name | Description | Type | Default | Required |
 | ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_config"></a> [config](#input\_config) | n/a | <pre>object({<br/>    bucket = string<br/>    user   = string<br/>    statements = list(object({<br/>      actions   = list(string)<br/>      resources = list(string)<br/>    }))<br/>  })</pre> | n/a | yes |
+| <a name="input_user"></a> [user](#input\_user) | Real reference to the user resource; the attachment depends on it, nothing else. Keeps policy documents plan-time when unrelated users change. | `string` | n/a | yes |
 
 ## Outputs
 

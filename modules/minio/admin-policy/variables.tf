@@ -52,3 +52,9 @@ variable "config" {
     error_message = "The user name must be a non-empty string."
   }
 }
+
+# Real reference to the user resource; the attachment depends on it,
+# nothing else. Keeps policy documents plan-time when unrelated users change.
+variable "user" {
+  type = string
+}

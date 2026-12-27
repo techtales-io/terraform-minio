@@ -10,16 +10,16 @@
 
 | Name | Version |
 | ---- | ------- |
-| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.9.0, <= 1.17.1 |
-| <a name="requirement_minio"></a> [minio](#requirement\_minio) | 3.45.1 |
-| <a name="requirement_vault"></a> [vault](#requirement\_vault) | 5.13.0 |
+| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.9.0, <= 1.17.3 |
+| <a name="requirement_minio"></a> [minio](#requirement\_minio) | 3.49.1 |
+| <a name="requirement_vault"></a> [vault](#requirement\_vault) | 5.14.0 |
 
 ## Providers
 
 | Name | Version |
 | ---- | ------- |
-| <a name="provider_minio"></a> [minio](#provider\_minio) | 3.45.1 |
-| <a name="provider_vault"></a> [vault](#provider\_vault) | 5.13.0 |
+| <a name="provider_minio"></a> [minio](#provider\_minio) | 3.49.1 |
+| <a name="provider_vault"></a> [vault](#provider\_vault) | 5.14.0 |
 
 ## Modules
 
@@ -35,9 +35,9 @@
 
 | Name | Type |
 | ---- | ---- |
-| [minio_s3_bucket_replication.backup](https://registry.terraform.io/providers/aminueza/minio/3.45.1/docs/resources/s3_bucket_replication) | resource |
-| [minio_s3_bucket_replication.terraform](https://registry.terraform.io/providers/aminueza/minio/3.45.1/docs/resources/s3_bucket_replication) | resource |
-| [vault_generic_secret.terraform_minio](https://registry.terraform.io/providers/hashicorp/vault/5.13.0/docs/data-sources/generic_secret) | data source |
+| [minio_s3_bucket_replication.backup](https://registry.terraform.io/providers/aminueza/minio/3.49.1/docs/resources/s3_bucket_replication) | resource |
+| [minio_s3_bucket_replication.terraform](https://registry.terraform.io/providers/aminueza/minio/3.49.1/docs/resources/s3_bucket_replication) | resource |
+| [vault_generic_secret.terraform_minio](https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/generic_secret) | data source |
 
 ## Inputs
 

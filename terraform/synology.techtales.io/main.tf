@@ -34,15 +34,15 @@ module "buckets" {
 }
 
 module "bucket_policies" {
-  depends_on = [module.buckets, module.users]
-  for_each   = module.yaml.data.policies
-  source     = "../../modules/minio/policy"
-  config     = each.value
+  for_each = module.yaml.data.policies
+  source   = "../../modules/minio/policy"
+  config   = each.value
+  user     = module.users[each.value.user].data.name
 }
 
 module "admin_policies" {
-  depends_on = [module.users]
-  for_each   = module.yaml.data.admin_policies
-  source     = "../../modules/minio/admin-policy"
-  config     = each.value
+  for_each = module.yaml.data.admin_policies
+  source   = "../../modules/minio/admin-policy"
+  config   = each.value
+  user     = module.users[each.value.spec.user].data.name
 }
