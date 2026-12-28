@@ -1,0 +1,22 @@
+---
+# Writer identity: restic backup key for sparkdash_config, resident on bifrost only.
+# Delete is required by restic forget --prune; the repo holds dashboard config and history.
+apiVersion: terraform.techtales.io/v1alpha1
+kind: MinioUser
+metadata:
+  name: sparkdash-config-backup
+  namespace: nas.techtales.io
+spec:
+  description: restic writer for the sparkdash_config volume on bifrost
+  disabled: false
+  permissions:
+    - bucket: sparkdash-config-backup
+      path: /*
+      actions:
+        - ListBucket
+    - bucket: sparkdash-config-backup
+      path: /*
+      actions:
+        - GetObject
+        - PutObject
+        - DeleteObject

@@ -1,0 +1,20 @@
+---
+# Recovery identity: list+get only, never resident on the source host.
+# Used for restore drills and real restores; its key lives off-host.
+apiVersion: terraform.techtales.io/v1alpha1
+kind: MinioUser
+metadata:
+  name: sparkdash-config-backup-ro
+  namespace: nas.techtales.io
+spec:
+  description: recovery reader for the sparkdash_config restic repository
+  disabled: false
+  permissions:
+    - bucket: sparkdash-config-backup
+      path: /*
+      actions:
+        - ListBucket
+    - bucket: sparkdash-config-backup
+      path: /*
+      actions:
+        - GetObject
